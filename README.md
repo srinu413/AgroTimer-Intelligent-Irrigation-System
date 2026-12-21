@@ -221,7 +221,7 @@ Follow these steps to build and run the AgroTimer project:
 - Configure the required clock frequency.
 - Start the simulation and verify the system operation.
 
-## 9. Future Enhancements
+## 10. Future Enhancements
 
 The following features can be added to improve the AgroTimer system:
 
@@ -234,7 +234,7 @@ The following features can be added to improve the AgroTimer system:
 - **Data Logging:** Maintain historical records of pump operation and sensor readings.
 - **Advanced Notifications:** Send alerts when emergency shutdown or abnormal operating conditions occur.
 
-## 10. Author
+## 11. Author
 
 **Project Name:** AgroTimer – Intelligent Plant Monitoring and Automated Irrigation System
 
@@ -248,7 +248,7 @@ The following features can be added to improve the AgroTimer system:
 
 **Microcontroller:** LPC21xx Series
 
-## 11. Development Tools
+## 12. Development Tools
 
 | Tool | Purpose |
 |---|---|
@@ -259,7 +259,7 @@ The following features can be added to improve the AgroTimer system:
 | Git | Version control |
 | GitHub | Source code hosting and project documentation |
 
-## 12. License
+## 13. License
 
 This project is intended for educational and academic purposes.
 

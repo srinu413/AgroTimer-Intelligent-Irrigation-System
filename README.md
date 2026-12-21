@@ -141,7 +141,7 @@ The Proteus simulation is used to verify the peripheral connections, sensor inpu
 ### 8.1 Proteus Circuit Diagram
 
 ```text
-<img width="940" height="521" alt="image" src="https://github.com/user-attachments/assets/d1de7a3c-85f1-4c6c-9d4b-5b5048cbc9d1" />
+<img width="940" height="521" alt="image" src="https://github.com/user-attachments/assets/5d2b2a77-0a8d-4893-988c-f88adacf0601" />
 
 ```
 
@@ -244,7 +244,7 @@ The following features can be added to improve the AgroTimer system:
 
 **Project Name:** AgroTimer – Intelligent Plant Monitoring and Automated Irrigation System
 
-**Developed By:** Koushik
+**Developed By:** Srinu
 
 **Qualification:** B.Tech – Electronics and Communication Engineering
 

@@ -114,18 +114,64 @@ The project is organized into separate driver files and application modules for 
 ```text
 AgroTimer/
 │
-├── README.md/
+├── main_agro.c
 │
-├── Circuit_Diagrams/
+├── Application/
+│   ├── agro.c
+│   ├── agro.h
+│   ├── menu.c
+│   └── menu.h
 │
-├── Project_Photos/
+├── GPIO/
+│   ├── agro_gpio.c
+│   └── agro_gpio.h
+│
+├── ADC/
+│   ├── adc.c
+│   ├── adc.h
+│   └── adc_defines.h
+│
+├── LCD/
+│   ├── lcd.c
+│   ├── lcd.h
+│   └── lcd_defines.h
+│
+├── Keypad/
+│   ├── keypad.c
+│   ├── keypad.h
+│   └── keypad_defines.h
+│
+├── RTC/
+│   ├── rtc.c
+│   ├── rtc.h
+│   └── rtc_defines.h
+│
+├── Timer/
+│   ├── timer.c
+│   ├── timer.h
+│   └── timer_defines.h
+│
+├── Interrupt/
+│   ├── eint1.c
+│   └── eint1.h
+│
+├── UART/
+│   ├── uart_agro.c
+│   └── uart_agro.h
+│
+└── Documentation/
+    ├── Proteus_Circuit.png
+    └── Block_Diagram.png
 ```
+
+*Note: This is a suggested logical folder structure. The actual files and filenames should match your Keil project.*
 
 ## 7. Systematic Block Diagram
 
 The following block diagram illustrates the overall architecture and communication between the input devices, LPC21xx microcontroller, and output devices.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/bdecb565-0a8c-461a-8157-aef2c4014fbf" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/28b7567d-405a-42d5-9813-c20c105c91ef" />
+
 
 ## 8. Proteus Circuit Diagram
 
@@ -137,7 +183,7 @@ The Proteus simulation is used to verify the peripheral connections, sensor inpu
 
 ### 8.1 Proteus Circuit Diagram
 
-<img width="940" height="521" alt="image" src="https://github.com/user-attachments/assets/ef1ee9dd-7bf0-48d0-b350-bcbbe0f27cce" />
+<img width="940" height="521" alt="image" src="https://github.com/user-attachments/assets/a605118c-0ecf-4c50-83cb-5e28e83ccdd2" />
 
 ### 8.2 Circuit Description
 
@@ -161,7 +207,7 @@ The Proteus simulation is used to verify the peripheral connections, sensor inpu
 - Configuration menu operation.
 - Emergency pump shutdown.
 
----
+<img width="959" height="459" alt="image" src="https://github.com/user-attachments/assets/18d86e73-8c2c-45b7-8137-b2fe4f1be085" />
 
 **Project:** AgroTimer – Intelligent Plant Monitoring and Automated Irrigation System
 
@@ -173,7 +219,7 @@ The Proteus simulation is used to verify the peripheral connections, sensor inpu
 
 **Simulation Tool:** Proteus Design Suite
 
-## 12. How to Run the Project
+## 9. How to Run the Project
 
 Follow these steps to build and run the AgroTimer project:
 
@@ -221,7 +267,7 @@ Follow these steps to build and run the AgroTimer project:
 - Configure the required clock frequency.
 - Start the simulation and verify the system operation.
 
-## 13. Future Enhancements
+## 9. Future Enhancements
 
 The following features can be added to improve the AgroTimer system:
 
@@ -234,7 +280,7 @@ The following features can be added to improve the AgroTimer system:
 - **Data Logging:** Maintain historical records of pump operation and sensor readings.
 - **Advanced Notifications:** Send alerts when emergency shutdown or abnormal operating conditions occur.
 
-## 14. Author
+## 10. Author
 
 **Project Name:** AgroTimer – Intelligent Plant Monitoring and Automated Irrigation System
 
@@ -248,7 +294,7 @@ The following features can be added to improve the AgroTimer system:
 
 **Microcontroller:** LPC21xx Series
 
-## 15. Development Tools
+## 11. Development Tools
 
 | Tool | Purpose |
 |---|---|
@@ -259,7 +305,7 @@ The following features can be added to improve the AgroTimer system:
 | Git | Version control |
 | GitHub | Source code hosting and project documentation |
 
-## 16. License
+## 12. License
 
 This project is intended for educational and academic purposes.
 

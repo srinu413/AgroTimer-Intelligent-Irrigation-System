@@ -55,8 +55,8 @@ The main objective is to reduce water wastage, minimize manual intervention, and
 | LCD Data Lines (D0–D7) | P0.8–P0.15 |
 | LCD RS | P0.16 |
 | LCD EN | P0.17 |
-| Keypad Rows | P1.16–P1.19 |
-| Keypad Columns | P1.20–P1.23 |
+| Keypad Rows | P1.24–P1.27 |
+| Keypad Columns | P1.28–P1.31 |
 
 ## 4. Software and Tools Used
 
@@ -111,58 +111,13 @@ The AgroTimer system operates according to the following sequence:
 
 The project is organized into separate driver files and application modules for easy development, debugging, and maintenance.
 
-```text
 AgroTimer/
 │
-├── main_agro.c
+├── README.md/
 │
-├── Application/
-│   ├── agro.c
-│   ├── agro.h
-│   ├── menu.c
-│   └── menu.h
+├── Circuit_Diagrams/
 │
-├── GPIO/
-│   ├── agro_gpio.c
-│   └── agro_gpio.h
-│
-├── ADC/
-│   ├── adc.c
-│   ├── adc.h
-│   └── adc_defines.h
-│
-├── LCD/
-│   ├── lcd.c
-│   ├── lcd.h
-│   └── lcd_defines.h
-│
-├── Keypad/
-│   ├── keypad.c
-│   ├── keypad.h
-│   └── keypad_defines.h
-│
-├── RTC/
-│   ├── rtc.c
-│   ├── rtc.h
-│   └── rtc_defines.h
-│
-├── Timer/
-│   ├── timer.c
-│   ├── timer.h
-│   └── timer_defines.h
-│
-├── Interrupt/
-│   ├── eint1.c
-│   └── eint1.h
-│
-├── UART/
-│   ├── uart_agro.c
-│   └── uart_agro.h
-│
-└── Documentation/
-    ├── Proteus_Circuit.png
-    └── Block_Diagram.png
-```
+├── Project_Photos/
 
 *Note: This is a suggested logical folder structure. The actual files and filenames should match your Keil project.*
 
@@ -170,8 +125,7 @@ AgroTimer/
 
 The following block diagram illustrates the overall architecture and communication between the input devices, LPC21xx microcontroller, and output devices.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/28b7567d-405a-42d5-9813-c20c105c91ef" />
-
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/6ded0bd2-5cd6-4e9e-8d5a-55985ae423ee" />
 
 ## 8. Proteus Circuit Diagram
 

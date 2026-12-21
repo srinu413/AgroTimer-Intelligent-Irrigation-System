@@ -146,56 +146,63 @@ The Proteus simulation is used to verify the peripheral connections, sensor inpu
 
 
 9. LCD Display Results
+   
 The 16×2 LCD displays real-time soil moisture, temperature, time, and pump status.
 
 Automatic Pump ON
+
 <img width="968" height="281" alt="image" src="https://github.com/user-attachments/assets/8dc9fe75-4c43-4c78-a814-e72466969ae5" />
 
 Automatic Pump OFF
+
 <img width="968" height="249" alt="image" src="https://github.com/user-attachments/assets/6ae9388c-ff9a-460b-862c-7d66fe34d06d" />
 
 Emergency Shutdown
+
 <img width="979" height="241" alt="image" src="https://github.com/user-attachments/assets/fc3a3181-5c2b-419a-be58-ee4d93edca6d" />
 
 10. Hardware Implementation
+
 The hardware implementation demonstrates the interfacing of the LPC2148 microcontroller with the sensors, LCD, keypad, switches, and irrigation control circuit.
 <img width="972" height="580" alt="image" src="https://github.com/user-attachments/assets/a6abcfe8-d08f-4b8f-957c-74f7d3ada58d" />
 
-11. UART Serial Monitoring
+12. UART Serial Monitoring
+
 UART communication is used to monitor sensor readings, pump operations, system status, maximum runtime messages, and emergency alerts through a serial terminal.
 <img width="959" height="459" alt="image" src="https://github.com/user-attachments/assets/384e6e27-cddb-4d3a-8f93-84d987689543" />
 
-13. How to Run the Project
-Open the project in Keil µVision IDE.
-Compile the Embedded C source code.
-Generate the HEX file.
-Load the HEX file into Proteus or program the LPC21xx board using Flash Magic.
-Connect the hardware and power ON the system.
-Verify sensor readings, pump operation, and emergency control.
+14. How to Run the Project
 
-14. Future Enhancements
-IoT-based remote monitoring.
-Mobile application integration.
-Cloud-based data storage.
-Multiple-zone irrigation control.
-Water-level monitoring.
+  1.Open the project in Keil µVision IDE.
+  2.Compile the Embedded C source code.
+  3.Generate the HEX file.
+  4.Load the HEX file into Proteus or program the LPC21xx board using       Flash Magic.
+  5.Connect the hardware and power ON the system.
+  6.Verify sensor readings, pump operation, and emergency control.
 
-15. Author
-Name: Koushik
-Qualification: B.Tech – Electronics and Communication Engineering
-Domain: Embedded Systems
+16. Future Enhancements
+  . IoT-based remote monitoring.
+  . Mobile application integration.
+  . Cloud-based data storage.
+  . Multiple-zone irrigation control.
+  . Water-level monitoring.
 
-16. Development Tools
-Embedded C
-Keil µVision IDE
-Flash Magic
-Proteus Design Suite
-Visual Studio Code
-Git and GitHub
+17. Author
+  . Name: Srinu
+  . Qualification: B.Tech – Electronics and Communication Engineering
+  . Domain: Embedded Systems
 
-17. License
+18. Development Tools
+  . Embedded C
+  . Keil µVision IDE
+  . Flash Magic
+  . Proteus Design Suite
+  . Visual Studio Code
+  . Git and GitHub
+
+19. License
 This project is licensed under the MIT License. See the LICENSE file for details.
 
-Project Domain: Embedded Systems
-Department: Electronics and Communication Engineering (ECE)
-Project Type: Hardware Implementation and Embedded C Programming
+  . Project Domain: Embedded Systems
+  . Department: Electronics and Communication Engineering (ECE)
+  . Project Type: Hardware Implementation and Embedded C Programming

@@ -114,115 +114,20 @@ The project is organized into separate driver files and application modules for 
 ```text
 AgroTimer/
 │
-├── main_agro.c
+├── README.md/
 │
-├── Application/
-│   ├── agro.c
-│   ├── agro.h
-│   ├── menu.c
-│   └── menu.h
+├── Circuit_Diagrams/
 │
-├── GPIO/
-│   ├── agro_gpio.c
-│   └── agro_gpio.h
-│
-├── ADC/
-│   ├── adc.c
-│   ├── adc.h
-│   └── adc_defines.h
-│
-├── LCD/
-│   ├── lcd.c
-│   ├── lcd.h
-│   └── lcd_defines.h
-│
-├── Keypad/
-│   ├── keypad.c
-│   ├── keypad.h
-│   └── keypad_defines.h
-│
-├── RTC/
-│   ├── rtc.c
-│   ├── rtc.h
-│   └── rtc_defines.h
-│
-├── Timer/
-│   ├── timer.c
-│   ├── timer.h
-│   └── timer_defines.h
-│
-├── Interrupt/
-│   ├── eint1.c
-│   └── eint1.h
-│
-├── UART/
-│   ├── uart_agro.c
-│   └── uart_agro.h
-│
-└── Documentation/
-    ├── Proteus_Circuit.png
-    └── Block_Diagram.png
+├── Project_Photos/
 ```
-
-*Note: This is a suggested logical folder structure. The actual files and filenames should match your Keil project.*
 
 ## 7. Systematic Block Diagram
 
 The following block diagram illustrates the overall architecture and communication between the input devices, LPC21xx microcontroller, and output devices.
 
 ```text
-              +-----------------------+
-              |     INPUT SECTION     |
-              +-----------------------+
-                         |
-          +--------------+--------------+
-          |              |              |
-    +-----------+  +-----------+  +-----------+
-    |   Soil    |  |   LM35    |  |   RTC     |
-    | Moisture  |  |  Sensor   |  |  Module   |
-    |  Sensor   |  |           |  |           |
-    +-----------+  +-----------+  +-----------+
-          |              |              |
-          +--------------+--------------+
-                         |
-                         v
-              +-----------------------+
-              |      LPC21xx          |
-              |   MICROCONTROLLER     |
-              |                       |
-              |  +-----------------+  |
-              |  | ADC             |  |
-              |  | GPIO            |  |
-              |  | RTC             |  |
-              |  | TIMER           |  |
-              |  | EINT1 / EINT2   |  |
-              |  | UART            |  |
-              |  +-----------------+  |
-              +-----------------------+
-                         |
-          +--------------+--------------+
-          |              |              |
-          v              v              v
-    +-----------+  +-----------+  +-----------+
-    |   LCD     |  |  Keypad   |  | UART      |
-    | 16 x 2    |  |  4 x 4    |  | Serial    |
-    | Display   |  |           |  | Monitor   |
-    +-----------+  +-----------+  +-----------+
-                         |
-                         v
-              +-----------------------+
-              |    PUMP CONTROL       |
-              |   Relay / Driver      |
-              +-----------------------+
-                         |
-                         v
-              +-----------------------+
-              |      DC WATER PUMP    |
-              +-----------------------+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4c88433e-0a2e-4011-877e-ce39bee5b933" />
 
-    Configuration Switch: SW3 / EINT1
-    Emergency Switch: SW4 / EINT2
-    Mode and Manual Switches: GPIO Inputs
 ```
 
 ## 8. Proteus Circuit Diagram
@@ -235,10 +140,9 @@ The Proteus simulation is used to verify the peripheral connections, sensor inpu
 
 ### 8.1 Proteus Circuit Diagram
 
-**Insert your complete Proteus circuit screenshot below.**
-
 ```text
-[Insert Proteus Circuit Diagram Image Here]
+<img width="940" height="521" alt="image" src="https://github.com/user-attachments/assets/d1de7a3c-85f1-4c6c-9d4b-5b5048cbc9d1" />
+
 ```
 
 ### 8.2 Circuit Description

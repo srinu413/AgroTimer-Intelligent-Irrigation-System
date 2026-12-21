@@ -115,113 +115,23 @@ The project is organized into separate driver files and application modules for 
 
 ```text
 AgroTimer/
-├── pmain.c
 │
-├── types/
-│   ├── ptypes.h
+├── README.md/
 │
-├── delay/
-│   ├── pdelay.c
-│   ├── pdelay.h
-│ 
-├── Application/
-│   ├── menu.c
-│ 
-├── GPIO/
-│   ├── pgpio.c
-│  
-├── ADC/
-│   ├── padc.c
+├── Circuit_Diagrams/
 │
-├── LCD/
-│   ├── plcd.c
-│   ├── plcd.h
-│
-├── Keypad/
-│   ├── pkeypad.c
-│
-├── RTC/
-│   ├── prtc.c
-│   
-├── Timer/
-│   ├── ptimer.c
-│
-├── Interrupt/
-│   ├── pinterrupt.c
-│ 
-├── Irrigation/
-│   ├── pirrigation.c
-│
-├── UART/
-│   ├── puart.c
-│
-├── project/
-│   ├── pproject.h
-│   
-└── Documentation/
-    ├── Proteus_Circuit.png
-    └── Block_Diagram.png
+├── Project_Photos/
 ```
-
-*Note: This is a suggested logical folder structure. The actual files and filenames should match your Keil project.*
 
 ## 7. Systematic Block Diagram
 
-The following block diagram illustrates the overall architecture and communication between the input devices, LPC21xx microcontroller, and output devices.
+The block diagram illustrates the overall architecture of AgroTimer, showing the sensor inputs, user interfaces, LPC2148 microcontroller, pump control, LCD display, UART communication, and power supply.
 
-```text
-              +-----------------------+
-              |     INPUT SECTION     |
-              +-----------------------+
-                         |
-          +--------------+--------------+
-          |              |              |
-    +-----------+  +-----------+  +-----------+
-    |   Soil    |  |   LM35    |  |   RTC     |
-    | Moisture  |  |  Sensor   |  |  Module   |
-    |  Sensor   |  |           |  |           |
-    +-----------+  +-----------+  +-----------+
-          |              |              |
-          +--------------+--------------+
-                         |
-                         v
-              +-----------------------+
-              |      LPC21xx          |
-              |   MICROCONTROLLER     |
-              |                       |
-              |  +-----------------+  |
-              |  | ADC             |  |
-              |  | GPIO            |  |
-              |  | RTC             |  |
-              |  | TIMER           |  |
-              |  | EINT1 / EINT2   |  |
-              |  | UART            |  |
-              |  +-----------------+  |
-              +-----------------------+
-                         |
-          +--------------+--------------+
-          |              |              |
-          v              v              v
-    +-----------+  +-----------+  +-----------+
-    |   LCD     |  |  Keypad   |  | UART      |
-    | 16 x 2    |  |  4 x 4    |  | Serial    |
-    | Display   |  |           |  | Monitor   |
-    +-----------+  +-----------+  +-----------+
-                         |
-                         v
-              +-----------------------+
-              |    PUMP CONTROL       |
-              |   Relay / Driver      |
-              +-----------------------+
-                         |
-                         v
-              +-----------------------+
-              |      DC WATER PUMP    |
-              +-----------------------+
+System Block Diagram:
 
-    Configuration Switch: SW3 / EINT1
-    Emergency Switch: SW4 / EINT2
-    Mode and Manual Switches: GPIO Inputs
+```
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/571ee7f9-7e70-40a9-b0ff-2265d8e9e640" />
+
 ```
 
 ## 8. Proteus Circuit Diagram
@@ -236,133 +146,57 @@ The Proteus simulation is used to verify the peripheral connections, sensor inpu
 
 <img width="1024" height="791" alt="b0b32c63-a9b8-4f76-a0c8-16f3c82881cc" src="https://github.com/user-attachments/assets/d707e9c3-60df-46c2-832e-2400ed063af7" />
 
-<img width="720" height="1600" alt="circuit" src="https://github.com/user-attachments/assets/cd3dfa5c-5508-48aa-ae18-80d232ba0c6b" />
+9. LCD Display Results
+The 16×2 LCD displays real-time soil moisture, temperature, time, and pump status.
 
-<img width="1600" height="720" alt="emer" src="https://github.com/user-attachments/assets/7e51a105-5dbb-4c9d-9834-1e08ebb04da1" />
+Automatic Pump ON
+<img width="968" height="281" alt="image" src="https://github.com/user-attachments/assets/8dc9fe75-4c43-4c78-a814-e72466969ae5" />
 
-### 8.2 Circuit Description
+Automatic Pump OFF
+<img width="968" height="249" alt="image" src="https://github.com/user-attachments/assets/6ae9388c-ff9a-460b-862c-7d66fe34d06d" />
 
-- The soil moisture sensor is connected to the ADC input of the microcontroller.
-- The LM35 temperature sensor is connected to another ADC input.
-- The LCD is connected through GPIO pins to display system information.
-- The keypad is connected to GPIO pins for configuration.
-- The RTC provides current date and time for scheduled irrigation.
-- SW3 is connected to EINT1 for opening the configuration menu.
-- SW4 is connected to EINT2 for emergency shutdown.
-- The pump is controlled through a relay or motor driver connected to P0.4.
-- UART provides serial communication for monitoring system operations.
+Emergency Shutdown
+<img width="979" height="241" alt="image" src="https://github.com/user-attachments/assets/fc3a3181-5c2b-419a-be58-ee4d93edca6d" />
 
-- Sensor readings displayed on the LCD.
-- Automatic pump ON/OFF operation.
-- RTC-based irrigation scheduling.
-- Maximum runtime control.
-- Manual irrigation operation.
-- Configuration menu operation.
-- Emergency pump shutdown.
-  
-<img width="1600" height="720" alt="simulation op" src="https://github.com/user-attachments/assets/3fada523-8fc9-4d38-98fd-1f2c839b0f23" />
+10. Hardware Implementation
+The hardware implementation demonstrates the interfacing of the LPC2148 microcontroller with the sensors, LCD, keypad, switches, and irrigation control circuit.
+<img width="972" height="580" alt="image" src="https://github.com/user-attachments/assets/a6abcfe8-d08f-4b8f-957c-74f7d3ada58d" />
 
----
+11. UART Serial Monitoring
+UART communication is used to monitor sensor readings, pump operations, system status, maximum runtime messages, and emergency alerts through a serial terminal.
+<img width="959" height="459" alt="image" src="https://github.com/user-attachments/assets/384e6e27-cddb-4d3a-8f93-84d987689543" />
 
-**Project:** AgroTimer – Intelligent Plant Monitoring and Automated Irrigation System
+13. How to Run the Project
+Open the project in Keil µVision IDE.
+Compile the Embedded C source code.
+Generate the HEX file.
+Load the HEX file into Proteus or program the LPC21xx board using Flash Magic.
+Connect the hardware and power ON the system.
+Verify sensor readings, pump operation, and emergency control.
 
-**Controller:** LPC21xx Series
+14. Future Enhancements
+IoT-based remote monitoring.
+Mobile application integration.
+Cloud-based data storage.
+Multiple-zone irrigation control.
+Water-level monitoring.
 
-**Programming Language:** Embedded C
+15. Author
+Name: Koushik
+Qualification: B.Tech – Electronics and Communication Engineering
+Domain: Embedded Systems
 
-**IDE:** Keil µVision
+16. Development Tools
+Embedded C
+Keil µVision IDE
+Flash Magic
+Proteus Design Suite
+Visual Studio Code
+Git and GitHub
 
-**Simulation Tool:** Proteus Design Suite
-## 9. How to Run the Project
+17. License
+This project is licensed under the MIT License. See the LICENSE file for details.
 
-Follow these steps to build and run the AgroTimer project:
-
-### Step 1: Download the Project
-- Clone or download the AgroTimer repository from GitHub.
-- Extract the project files if downloaded as a ZIP file.
-
-### Step 2: Open the Project
-- Open Keil µVision IDE.
-- Open the AgroTimer project file (`.uvproj` or `.uvprojx`).
-- Verify that all source files and header files are included in the project.
-
-### Step 3: Configure the Microcontroller
-- Select the appropriate LPC21xx microcontroller.
-- Configure the required clock settings.
-- Verify the peripheral pin configurations.
-
-### Step 4: Compile the Program
-- Build the project using the Keil µVision IDE.
-- Check for compilation and linker errors.
-- Generate the HEX file after successful compilation.
-
-### Step 5: Program the Microcontroller
-- Connect the LPC21xx development board to the computer.
-- Use Flash Magic to program the generated HEX file into the microcontroller.
-
-### Step 6: Connect the Hardware
-- Connect the soil moisture sensor and LM35 temperature sensor.
-- Connect the LCD and keypad.
-- Connect the RTC and control switches.
-- Connect the pump driver circuit.
-- Verify all power supply and ground connections.
-
-### Step 7: Run the System
-- Power ON the controller.
-- Observe the sensor readings on the LCD.
-- Test automatic irrigation and RTC scheduling.
-- Test manual pump operation.
-- Test the configuration menu.
-- Verify emergency shutdown functionality.
-
-### Step 8: Proteus Simulation (Optional)
-- Open the Proteus circuit file (`.pdsprj`).
-- Load the compiled HEX file into the microcontroller.
-- Configure the required clock frequency.
-- Start the simulation and verify the system operation.
-
-## 10. Future Enhancements
-
-The following features can be added to improve the AgroTimer system:
-
-- **IoT Integration:** Monitor and control irrigation remotely using an internet connection.
-- **Mobile Application:** Develop a mobile application for remote monitoring and configuration.
-- **Cloud Data Storage:** Store soil moisture and temperature readings for historical analysis.
-- **Multiple Irrigation Zones:** Control watering for multiple plants or agricultural areas independently.
-- **Water Level Monitoring:** Add a water-level sensor to prevent pump operation when the water tank is empty.
-- **Weather Forecast Integration:** Adjust irrigation schedules according to weather conditions.
-- **Data Logging:** Maintain historical records of pump operation and sensor readings.
-- **Advanced Notifications:** Send alerts when emergency shutdown or abnormal operating conditions occur.
-
-## 11. Author
-
-**Project Name:** AgroTimer – Intelligent Plant Monitoring and Automated Irrigation System
-
-**Developed By:** Srinu
-
-**Qualification:** B.Tech – Electronics and Communication Engineering
-
-**Domain:** Embedded Systems
-
-**Programming Language:** Embedded C
-
-**Microcontroller:** LPC21xx Series
-
-## 12. Development Tools
-
-| Tool | Purpose |
-|---|---|
-| Keil µVision IDE | Embedded C development and compilation |
-| Flash Magic | Programming the microcontroller |
-| Proteus Design Suite | Circuit design and simulation |
-| Visual Studio Code | Source code and README editing |
-| Git | Version control |
-| GitHub | Source code hosting and project documentation |
-
-## 13. License
-
-This project is intended for educational and academic purposes.
-
-You may use, study, and modify the source code with appropriate acknowledgement of the original project author.
-
-Unless a separate license file is added to this repository, all rights are reserved by the author.
+Project Domain: Embedded Systems
+Department: Electronics and Communication Engineering (ECE)
+Project Type: Hardware Implementation and Embedded C Programming

@@ -1,4 +1,5 @@
 # 🌱 AgroTimer – Intelligent Plant Monitoring and Automated Irrigation System
+<img width="968" height="281" alt="image" src="https://github.com/user-attachments/assets/7fcab3af-8a6e-4d27-81ce-d02d098d9d04" />
 
 ## 1. Project Overview
 

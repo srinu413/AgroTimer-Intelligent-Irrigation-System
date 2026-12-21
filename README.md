@@ -128,7 +128,7 @@ The block diagram illustrates the overall architecture of AgroTimer, showing the
 System Block Diagram:
 
 ```
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/571ee7f9-7e70-40a9-b0ff-2265d8e9e640" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/af1ec5ad-3854-4944-b619-3d621e4fdfd1" />
 
 ```
 
@@ -143,6 +143,7 @@ The Proteus simulation is used to verify the peripheral connections, sensor inpu
 ### 8.1 Proteus Circuit Diagram
 
 <img width="1024" height="791" alt="b0b32c63-a9b8-4f76-a0c8-16f3c82881cc" src="https://github.com/user-attachments/assets/d707e9c3-60df-46c2-832e-2400ed063af7" />
+
 
 9. LCD Display Results
 The 16×2 LCD displays real-time soil moisture, temperature, time, and pump status.

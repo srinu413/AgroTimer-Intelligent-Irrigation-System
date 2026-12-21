@@ -1,5 +1,4 @@
 # 🌱 AgroTimer – Intelligent Plant Monitoring and Automated Irrigation System
-<img width="968" height="281" alt="image" src="https://github.com/user-attachments/assets/7fcab3af-8a6e-4d27-81ce-d02d098d9d04" />
 
 ## 1. Project Overview
 
@@ -126,10 +125,7 @@ AgroTimer/
 
 The following block diagram illustrates the overall architecture and communication between the input devices, LPC21xx microcontroller, and output devices.
 
-```text
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4c88433e-0a2e-4011-877e-ce39bee5b933" />
-
-```
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/bdecb565-0a8c-461a-8157-aef2c4014fbf" />
 
 ## 8. Proteus Circuit Diagram
 
@@ -141,10 +137,7 @@ The Proteus simulation is used to verify the peripheral connections, sensor inpu
 
 ### 8.1 Proteus Circuit Diagram
 
-```text
-<img width="940" height="521" alt="image" src="https://github.com/user-attachments/assets/5d2b2a77-0a8d-4893-988c-f88adacf0601" />
-
-```
+<img width="940" height="521" alt="image" src="https://github.com/user-attachments/assets/ef1ee9dd-7bf0-48d0-b350-bcbbe0f27cce" />
 
 ### 8.2 Circuit Description
 

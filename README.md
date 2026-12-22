@@ -136,130 +136,96 @@ The Proteus simulation is used to verify the peripheral connections, sensor inpu
 
 <img width="940" height="521" alt="image" src="https://github.com/user-attachments/assets/a605118c-0ecf-4c50-83cb-5e28e83ccdd2" />
 
-### 8.2 Circuit Description
+## 9. LCD Display Results
 
-- The soil moisture sensor is connected to the ADC input of the microcontroller.
-- The LM35 temperature sensor is connected to another ADC input.
-- The LCD is connected through GPIO pins to display system information.
-- The keypad is connected to GPIO pins for configuration.
-- The RTC provides current date and time for scheduled irrigation.
-- SW3 is connected to EINT1 for opening the configuration menu.
-- SW4 is connected to EINT2 for emergency shutdown.
-- The pump is controlled through a relay or motor driver connected to P0.4.
-- UART provides serial communication for monitoring system operations.
+The 16×2 LCD displays real-time soil moisture, temperature, time, and pump status.
 
-**Expected Simulation Output:**
+### Automatic Pump ON
 
-- Sensor readings displayed on the LCD.
-- Automatic pump ON/OFF operation.
-- RTC-based irrigation scheduling.
-- Maximum runtime control.
-- Manual irrigation operation.
-- Configuration menu operation.
-- Emergency pump shutdown.
+![Automatic Pump ON](https://private-user-images.githubusercontent.com/172580256/737402168-918be123-2681-449b-9cd5-228aa7966ed6.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc5MTMzNzUsIm5iZiI6MTc5NzkxMzA3NSwicGF0aCI6Ii8xNzI1ODAyNTYvNzM3NDAyMTY4LTkxOGJlMTIzLTI2ODEtNDQ5Yi05Y2Q1LTIyOGFhNzk2NmVkNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjIyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIyMlQwNDE3NTVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05Yzc5MWJiZmFiNDI3NjIzNmQ4YjEzOTc0OTdkMzE4OTE3YjYwMTk1MzdkZWY4OWM3ODZmZTEyOWEwYmI4YjAzJlgtQW16LUV4cGlyZXM9MzAw)
 
-<img width="959" height="459" alt="image" src="https://github.com/user-attachments/assets/18d86e73-8c2c-45b7-8137-b2fe4f1be085" />
+### Automatic Pump OFF
+
+![Automatic Pump OFF](https://private-user-images.githubusercontent.com/172580256/737402522-57992666-0a5e-4fee-b747-294776e89f61.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmditGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc5MTMzNzUsIm5iZiI6MTc5NzkxMzA3NSwicGF0aCI6Ii8xNzI1ODAyNTYvNzM3NDAyNTIyLTU3OTkyNjY2LTBhNWUtNGZlZS1iNzQ3LTI5NDc3NmU4OWY2MS5wbmcifQ.8cQQJrMVhO1zOtuCt8Iaoj9hNtPvmKKdOpNYtt2VWFo)
+
+### Emergency Shutdown
+
+![Emergency Shutdown](https://private-user-images.githubusercontent.com/172580256/737402924-2fe95daf-4b4a-41cb-a748-71c17c6e385b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc5MTMzNzUsIm5iZiI6MTc5NzkxMzA3NSwicGF0aCI6Ii8xNzI1ODAyNTYvNzM3NDAyOTI0LTJmZTk1ZGFmLTRiNGEtNDFjYi1hNzQ4LTcxYzE3YzZlMzg1Yi5wbmcifQ.oMCE5gw9JwaZWI5R31s_CZ3H9OmTSlk9F6KQ2DwbieU)
+
+---
+
+## 10. Hardware Implementation
+
+The hardware implementation demonstrates the interfacing of the LPC2148 microcontroller with the sensors, LCD, keypad, switches, and irrigation control circuit.
+
+![Hardware Implementation](https://private-user-images.githubusercontent.com/172580256/737401669-e8506bf2-5b48-4057-bec6-05ad0f20e5b6.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc5MTMzNzUsIm5iZiI6MTc5NzkxMzA3NSwicGF0aCI6Ii8xNzI1ODAyNTYvNzM3NDAxNjY5LWU4NTA2YmYyLTViNDgtNDA1Ny1iZWM2LTA1YWQwZjIwZTViNi5wbmcifQ.8doMYKBDtMN-j8YWqQTaDkQLd_nBpwoEi97YSeFc6uo)
+
+---
+
+## 11. UART Serial Monitoring
+
+UART communication is used to monitor sensor readings, pump operations, system status, maximum runtime messages, and emergency alerts through a serial terminal.
+
+![UART Serial Monitoring](https://private-user-images.githubusercontent.com/172580256/737403735-f5fb857e-8457-40a2-95e0-af9e563a888b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3Lmdithubusercontent.comIiwiZXhwIjoxNzk3OTEzMzc1LCJuYmYiOjE3OTc5MTMwNzUsInBhdGgiOiIvMTcyNTgwMjU2LzczNzQwMzczNS1mNWZiODU3ZS04NDU3LTQwYTItOTVlMC1hZjllNTYzYTg4OGIucG5nIn0.EU88i1_p75kivdXFxXaep7Zl65Crki7AeOtYCeVC4RQ)
+
+---
+
+## 12. How to Run the Project
+
+1. Open the project in Keil µVision IDE.
+2. Compile the Embedded C source code.
+3. Generate the HEX file.
+4. Load the HEX file into Proteus or program the LPC2148 board using Flash Magic.
+5. Connect the hardware and power ON the system.
+6. Verify sensor readings, pump operation, and emergency control.
+
+---
+
+## 13. Future Enhancements
+
+- IoT-based remote monitoring.
+- Mobile application integration.
+- Cloud-based data storage.
+- Multiple-zone irrigation control.
+- Water-level monitoring.
+
+---
+
+## 14. Author
+
+- **Name:** Srinu
+- **Qualification:** B.Tech – Electronics and Communication Engineering
+- **Domain:** Embedded Systems
+
+---
+
+## 15. Development Tools
+
+- Embedded C
+- Keil µVision IDE
+- Flash Magic
+- Proteus Design Suite
+- Visual Studio Code
+- Git and GitHub
+
+---
+
+## 16. License
+
+This project is licensed under the MIT License. See the `LICENSE` file for details.
+
+- **Project Domain:** Embedded Systems
+- **Department:** Electronics and Communication Engineering (ECE)
+- **Project Type:** Hardware Implementation and Embedded C Programming
+
+---
 
 **Project:** AgroTimer – Intelligent Plant Monitoring and Automated Irrigation System
 
-**Controller:** LPC21xx Series
+**Controller:** LPC2148
 
 **Programming Language:** Embedded C
 
 **IDE:** Keil µVision
 
 **Simulation Tool:** Proteus Design Suite
-
-## 9. How to Run the Project
-
-Follow these steps to build and run the AgroTimer project:
-
-### Step 1: Download the Project
-- Clone or download the AgroTimer repository from GitHub.
-- Extract the project files if downloaded as a ZIP file.
-
-### Step 2: Open the Project
-- Open Keil µVision IDE.
-- Open the AgroTimer project file (`.uvproj` or `.uvprojx`).
-- Verify that all source files and header files are included in the project.
-
-### Step 3: Configure the Microcontroller
-- Select the appropriate LPC21xx microcontroller.
-- Configure the required clock settings.
-- Verify the peripheral pin configurations.
-
-### Step 4: Compile the Program
-- Build the project using the Keil µVision IDE.
-- Check for compilation and linker errors.
-- Generate the HEX file after successful compilation.
-
-### Step 5: Program the Microcontroller
-- Connect the LPC21xx development board to the computer.
-- Use Flash Magic to program the generated HEX file into the microcontroller.
-
-### Step 6: Connect the Hardware
-- Connect the soil moisture sensor and LM35 temperature sensor.
-- Connect the LCD and keypad.
-- Connect the RTC and control switches.
-- Connect the pump driver circuit.
-- Verify all power supply and ground connections.
-
-### Step 7: Run the System
-- Power ON the controller.
-- Observe the sensor readings on the LCD.
-- Test automatic irrigation and RTC scheduling.
-- Test manual pump operation.
-- Test the configuration menu.
-- Verify emergency shutdown functionality.
-
-### Step 8: Proteus Simulation (Optional)
-- Open the Proteus circuit file (`.pdsprj`).
-- Load the compiled HEX file into the microcontroller.
-- Configure the required clock frequency.
-- Start the simulation and verify the system operation.
-
-## 10. Future Enhancements
-
-The following features can be added to improve the AgroTimer system:
-
-- **IoT Integration:** Monitor and control irrigation remotely using an internet connection.
-- **Mobile Application:** Develop a mobile application for remote monitoring and configuration.
-- **Cloud Data Storage:** Store soil moisture and temperature readings for historical analysis.
-- **Multiple Irrigation Zones:** Control watering for multiple plants or agricultural areas independently.
-- **Water Level Monitoring:** Add a water-level sensor to prevent pump operation when the water tank is empty.
-- **Weather Forecast Integration:** Adjust irrigation schedules according to weather conditions.
-- **Data Logging:** Maintain historical records of pump operation and sensor readings.
-- **Advanced Notifications:** Send alerts when emergency shutdown or abnormal operating conditions occur.
-
-## 11. Author
-
-**Project Name:** AgroTimer – Intelligent Plant Monitoring and Automated Irrigation System
-
-**Developed By:** Srinu
-
-**Qualification:** B.Tech – Electronics and Communication Engineering
-
-**Domain:** Embedded Systems
-
-**Programming Language:** Embedded C
-
-**Microcontroller:** LPC21xx Series
-
-## 12. Development Tools
-
-| Tool | Purpose |
-|---|---|
-| Keil µVision IDE | Embedded C development and compilation |
-| Flash Magic | Programming the microcontroller |
-| Proteus Design Suite | Circuit design and simulation |
-| Visual Studio Code | Source code and README editing |
-| Git | Version control |
-| GitHub | Source code hosting and project documentation |
-
-## 13. License
-
-This project is intended for educational and academic purposes.
-
-You may use, study, and modify the source code with appropriate acknowledgement of the original project author.
-
-Unless a separate license file is added to this repository, all rights are reserved by the author.

@@ -69,15 +69,14 @@ The main objective is to reduce water wastage, minimize manual intervention, and
 | UART Serial Terminal | Monitoring sensor readings and system messages |
 
 ### Embedded Peripherals Used
-
-- GPIO – Digital input and output control.
-- ADC – Soil moisture and temperature sensor interfacing.
-- RTC – Date and time management.
-- Timer – Pump runtime control and timing operations.
-- EINT1 and EINT2 – Configuration and emergency interrupts.
-- LCD – Display interfacing.
-- Keypad – User input.
-- UART – Serial communication.
+• GPIO: Digital input and output control.
+• ADC: Soil moisture and temperature sensor interfacing.
+• RTC: Date and time management.
+• Timer: Pump runtime control and timing operations.
+• EINT1 and EINT2: Configuration and emergency interrupts.
+• LCD: Display interfacing.
+• Keypad: User input.
+• UART: Serial communication.
 
 ## 5. Working Principle
 
@@ -118,8 +117,6 @@ AgroTimer/
 ├── Circuit_Diagrams/
 │
 ├── Project_Photos/
-
-*Note: This is a suggested logical folder structure. The actual files and filenames should match your Keil project.*
 
 ## 7. Systematic Block Diagram
 

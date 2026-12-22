@@ -110,6 +110,7 @@ The AgroTimer system operates according to the following sequence:
 
 The project is organized into separate driver files and application modules for easy development, debugging, and maintenance.
 
+│
 AgroTimer/
 │
 ├── README.md/

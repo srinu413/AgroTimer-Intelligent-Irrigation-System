@@ -142,7 +142,7 @@ The 16×2 LCD displays real-time soil moisture, temperature, time, and pump stat
 
 ### Automatic Pump ON
 
-![Automatic Pump ON](https://private-user-images.githubusercontent.com/172580256/737402168-918be123-2681-449b-9cd5-228aa7966ed6.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc5MTMzNzUsIm5iZiI6MTc5NzkxMzA3NSwicGF0aCI6Ii8xNzI1ODAyNTYvNzM3NDAyMTY4LTkxOGJlMTIzLTI2ODEtNDQ5Yi05Y2Q1LTIyOGFhNzk2NmVkNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjIyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIyMlQwNDE3NTVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05Yzc5MWJiZmFiNDI3NjIzNmQ4YjEzOTc0OTdkMzE4OTE3YjYwMTk1MzdkZWY4OWM3ODZmZTEyOWEwYmI4YjAzJlgtQW16LUV4cGlyZXM9MzAw)
+<img width="968" height="281" alt="image" src="https://github.com/user-attachments/assets/a02b6105-c66f-470b-9654-e7756f279b4b" />
 
 ### Automatic Pump OFF
 

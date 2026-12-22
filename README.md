@@ -108,16 +108,13 @@ The AgroTimer system operates according to the following sequence:
 
 ## 6. Project Folder Structure
 
-The project is organized into separate driver files and application modules for easy development, debugging, and maintenance.
-
-│
 AgroTimer/
 │
-├── README.md/
+├── README.md
 │
 ├── Circuit_Diagrams/
 │
-├── Project_Photos/
+└── Project_Photos/
 
 ## 7. Systematic Block Diagram
 

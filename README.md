@@ -53,8 +53,8 @@ The main objective is to reduce water wastage, minimize manual intervention, and
 | Configuration Switch (SW3) | P0.3 / EINT1 |
 | Emergency Switch (SW4) | P0.7 / EINT2 |
 | LCD Data Lines (D0–D7) | P0.8–P0.15 |
-| LCD RS | P0.16 |
-| LCD EN | P0.17 |
+| LCD RS | P1.22 |
+| LCD EN | P1.23 |
 | Keypad Rows | P1.24–P1.27 |
 | Keypad Columns | P1.28–P1.31 |
 
@@ -134,7 +134,7 @@ The Proteus simulation is used to verify the peripheral connections, sensor inpu
 
 ### 8.1 Proteus Circuit Diagram
 
-<img width="940" height="521" alt="image" src="https://github.com/user-attachments/assets/a605118c-0ecf-4c50-83cb-5e28e83ccdd2" />
+<img width="1024" height="791" alt="image" src="https://github.com/user-attachments/assets/6088a584-3a2f-48d2-ac30-72fcf4e262c7" />
 
 ## 9. LCD Display Results
 

@@ -122,7 +122,7 @@ AgroTimer/
 
 The following block diagram illustrates the overall architecture and communication between the input devices, LPC21xx microcontroller, and output devices.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/6ded0bd2-5cd6-4e9e-8d5a-55985ae423ee" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/98d07c9c-3469-4e78-a7d5-262e08703c31" />
 
 ## 8. Proteus Circuit Diagram
 

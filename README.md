@@ -108,6 +108,7 @@ The AgroTimer system operates according to the following sequence:
 
 ## 6. Project Folder Structure
 
+```text
 AgroTimer/
 │
 ├── README.md
@@ -115,6 +116,7 @@ AgroTimer/
 ├── Circuit_Diagrams/
 │
 └── Project_Photos/
+```
 
 ## 7. Systematic Block Diagram
 

@@ -146,29 +146,23 @@ The 16×2 LCD displays real-time soil moisture, temperature, time, and pump stat
 
 ### Automatic Pump OFF
 
-![Automatic Pump OFF](https://private-user-images.githubusercontent.com/172580256/737402522-57992666-0a5e-4fee-b747-294776e89f61.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmditGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc5MTMzNzUsIm5iZiI6MTc5NzkxMzA3NSwicGF0aCI6Ii8xNzI1ODAyNTYvNzM3NDAyNTIyLTU3OTkyNjY2LTBhNWUtNGZlZS1iNzQ3LTI5NDc3NmU4OWY2MS5wbmcifQ.8cQQJrMVhO1zOtuCt8Iaoj9hNtPvmKKdOpNYtt2VWFo)
+<img width="968" height="249" alt="image" src="https://github.com/user-attachments/assets/e1643577-5d6d-495b-870a-3bc130fef21e" />
 
 ### Emergency Shutdown
 
-![Emergency Shutdown](https://private-user-images.githubusercontent.com/172580256/737402924-2fe95daf-4b4a-41cb-a748-71c17c6e385b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc5MTMzNzUsIm5iZiI6MTc5NzkxMzA3NSwicGF0aCI6Ii8xNzI1ODAyNTYvNzM3NDAyOTI0LTJmZTk1ZGFmLTRiNGEtNDFjYi1hNzQ4LTcxYzE3YzZlMzg1Yi5wbmcifQ.oMCE5gw9JwaZWI5R31s_CZ3H9OmTSlk9F6KQ2DwbieU)
-
----
+<img width="979" height="241" alt="image" src="https://github.com/user-attachments/assets/0852882e-e5b2-442f-b444-03fc7c8f5c91" />
 
 ## 10. Hardware Implementation
 
 The hardware implementation demonstrates the interfacing of the LPC2148 microcontroller with the sensors, LCD, keypad, switches, and irrigation control circuit.
 
-![Hardware Implementation](https://private-user-images.githubusercontent.com/172580256/737401669-e8506bf2-5b48-4057-bec6-05ad0f20e5b6.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc5MTMzNzUsIm5iZiI6MTc5NzkxMzA3NSwicGF0aCI6Ii8xNzI1ODAyNTYvNzM3NDAxNjY5LWU4NTA2YmYyLTViNDgtNDA1Ny1iZWM2LTA1YWQwZjIwZTViNi5wbmcifQ.8doMYKBDtMN-j8YWqQTaDkQLd_nBpwoEi97YSeFc6uo)
-
----
+<img width="972" height="580" alt="image" src="https://github.com/user-attachments/assets/12f71138-2b1c-4bca-97c7-9ef5083a5d11" />
 
 ## 11. UART Serial Monitoring
 
 UART communication is used to monitor sensor readings, pump operations, system status, maximum runtime messages, and emergency alerts through a serial terminal.
 
-![UART Serial Monitoring](https://private-user-images.githubusercontent.com/172580256/737403735-f5fb857e-8457-40a2-95e0-af9e563a888b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3Lmdithubusercontent.comIiwiZXhwIjoxNzk3OTEzMzc1LCJuYmYiOjE3OTc5MTMwNzUsInBhdGgiOiIvMTcyNTgwMjU2LzczNzQwMzczNS1mNWZiODU3ZS04NDU3LTQwYTItOTVlMC1hZjllNTYzYTg4OGIucG5nIn0.EU88i1_p75kivdXFxXaep7Zl65Crki7AeOtYCeVC4RQ)
-
----
+<img width="959" height="459" alt="image" src="https://github.com/user-attachments/assets/18a9386f-2907-411a-8f69-4a46b3885aec" />
 
 ## 12. How to Run the Project
 
@@ -189,15 +183,11 @@ UART communication is used to monitor sensor readings, pump operations, system s
 - Multiple-zone irrigation control.
 - Water-level monitoring.
 
----
-
 ## 14. Author
 
 - **Name:** Srinu
 - **Qualification:** B.Tech – Electronics and Communication Engineering
 - **Domain:** Embedded Systems
-
----
 
 ## 15. Development Tools
 
@@ -208,8 +198,6 @@ UART communication is used to monitor sensor readings, pump operations, system s
 - Visual Studio Code
 - Git and GitHub
 
----
-
 ## 16. License
 
 This project is licensed under the MIT License. See the `LICENSE` file for details.
@@ -217,8 +205,6 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 - **Project Domain:** Embedded Systems
 - **Department:** Electronics and Communication Engineering (ECE)
 - **Project Type:** Hardware Implementation and Embedded C Programming
-
----
 
 **Project:** AgroTimer – Intelligent Plant Monitoring and Automated Irrigation System
 
